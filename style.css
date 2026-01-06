@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: radial-gradient(circle at top, #2b1055, #12001f);
+    color: #fff;
+}
+
+/* Pages */
+.container {
+    width: 100%;
+    height: 100%;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 70px 25px;
+    text-align: center;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Name */
+.name {
+    font-size: 4rem;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, #ff9a9e, #fad0c4, #fbc2eb);
+    -webkit-background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 25px rgba(255, 192, 203, 0.9);
+    margin-bottom: 40px;
+}
+
+/* Title */
+.title {
+    font-size: 2.6rem;
+    margin-bottom: 45px;
+    text-shadow: 0 0 18px pink;
+}
+
+/* Paragraphs */
+.para {
+    font-size: 1.3rem;
+    line-height: 2.2rem;
+    margin-bottom: 30px;
+    opacity: 0.95;
+}
+
+.big {
+    font-size: 1.6rem;
+}
+
+.small {
+    font-size: 1.05rem;
+    opacity: 0.85;
+}
+
+/* Friend line */
+.friend {
+    font-size: 2rem;
+    margin: 50px 0;
+    font-weight: bold;
+    color: #ffd1dc;
+    text-shadow: 0 0 25px #ff9ad5;
+}
+
+/* Joke */
+.joke {
+    margin-top: 45px;
+    font-size: 1.05rem;
+    opacity: 0.9;
+}
+
+/* Button */
+.btn {
+    margin-top: 50px;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+    color: #2b1055;
+    box-shadow: 0 0 25px rgba(255, 182, 193, 0.9);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.12);
+    box-shadow: 0 0 35px rgba(255, 182, 193, 1);
+}
+
+/* Sprinkles */
+#sprinkles span {
+    position: absolute;
+    top: -10px;
+    font-size: 20px;
+    animation: fall linear infinite;
+    opacity: 0.85;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
